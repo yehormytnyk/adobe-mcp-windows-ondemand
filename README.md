@@ -18,6 +18,8 @@ Run local Model Context Protocol (MCP) servers for Adobe Premiere Pro, After Eff
 
 This independent Windows integration builds on [Premiere Pro MCP](https://github.com/leancoderkavy/premiere-pro-mcp) 1.30.0 and [Lightroom MCP](https://github.com/Automaat/lightroom-mcp) 0.27.0, distributed as [`@mskalski/lightroom-mcp`](https://www.npmjs.com/package/@mskalski/lightroom-mcp). It requires a local Adobe installation and the corresponding in-app connectors.
 
+Built with AI coding agents (Codex, Claude and Gemini). The maintainer did the design, tested it on real Adobe installs and keeps it running.
+
 ## How it works
 
 | When you open | What starts | What the client uses |
